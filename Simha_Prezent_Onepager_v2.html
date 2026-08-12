@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How I recruit — M. Sai Simha Reddy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:             #FAFAF8;
+  --surface:        #F3F2EE;
+  --surface-2:      #ECEAE4;
+  --border:         #E0DDD6;
+  --border-strong:  #C8C4BC;
+  --accent:         #2A5C45;
+  --accent-light:   #EAF1ED;
+  --text-primary:   #1A1916;
+  --text-secondary: #4A4844;
+  --text-muted:     #8A8780;
+  --text-accent:    #2A5C45;
+  --font-sans: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background: var(--bg);
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 52px 24px 64px;
+}
+
+/* HEADER */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.headline {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.subline {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.rule {
+  border: none;
+  border-top: 0.5px solid var(--border);
+  margin: 28px 0;
+}
+
+.sec-label {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+/* SOURCING SECTION — left label + right content rows */
+.sourcing-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.s-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.s-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 28px;
+  flex-shrink: 0;
+  padding-top: 3px;
+}
+
+.s-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  background: var(--bg);
+  flex-shrink: 0;
+}
+
+.s-line {
+  width: 1px;
+  background: var(--border);
+  flex: 1;
+  margin: 3px 0;
+}
+
+.s-content {
+  flex: 1;
+  padding: 0 0 20px 12px;
+}
+
+.s-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+  line-height: 1.3;
+}
+
+.s-body {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--accent-light);
+  color: var(--text-accent);
+  border: 0.5px solid #C2D9CC;
+}
+
+.tag.tool {
+  background: var(--surface-2);
+  color: var(--text-secondary);
+  border-color: var(--border-strong);
+}
+
+/* DUAL TRACK — two column cards */
+.track-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.track-card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 16px;
+}
+
+.track-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-accent);
+  margin-bottom: 8px;
+}
+
+.track-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.track-body {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* AI TOOLS — 2x2 grid, plain */
+.ai-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ai-card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  padding: 15px 14px;
+}
+
+.ai-card-title {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+}
+
+.ai-card-body {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.ai-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.ai-tool {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 0.5px solid #C2D9CC;
+}
+
+/* PROOF */
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.proof-card {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 12px;
+  text-align: center;
+}
+
+.proof-num {
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.proof-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.footer-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.footer-meta {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.footer-meta a {
+  color: var(--text-accent);
+  text-decoration: none;
+}
+
+@media (max-width: 540px) {
+  .track-wrap { grid-template-columns: 1fr; }
+  .ai-grid    { grid-template-columns: 1fr; }
+  .proof-grid { grid-template-columns: 1fr 1fr; }
+  .headline   { font-size: 22px; }
+}
+
+@media print {
+  body { background: #fff; }
+  .page { padding: 32px 0; }
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="eyebrow">Associate Talent Partner · Prezent · August 2026</div>
+  <h1 class="headline">What it looks like when I'm actually recruiting</h1>
+  <p class="subline">M. Sai Simha Reddy &nbsp;·&nbsp; 6 years in TA &nbsp;·&nbsp; Immediate joiner &nbsp;·&nbsp; simhareddy8563@gmail.com</p>
+
+  <hr class="rule">
+
+  <!-- SECTION 1: SOURCING -->
+  <div class="sec-label">How I source — hands-on, not delegated</div>
+
+  <div class="sourcing-wrap">
+
+    <div class="s-row">
+      <div class="s-left"><div class="s-dot"></div><div class="s-line"></div></div>
+      <div class="s-content">
+        <div class="s-title">The brief comes first, sourcing comes second</div>
+        <div class="s-body">Before I open LinkedIn I sit with the hiring manager and pressure-test the requirement. What company profiles are we actually targeting. What does good look like versus what the JD says. What is the real compensation ceiling. Half the sourcing problems I have seen come from a brief nobody challenged. I challenge it upfront so I am not rebuilding the pipeline three weeks in.</div>
+        <div class="tag-row">
+          <span class="tag">HM intake</span>
+          <span class="tag">Brief calibration</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="s-row">
+      <div class="s-left"><div class="s-dot"></div><div class="s-line"></div></div>
+      <div class="s-content">
+        <div class="s-title">Direct sourcing, not inbound reliance</div>
+        <div class="s-body">LinkedIn Recruiter, Boolean and X-ray search, community sourcing, and referral activation are my primary channels. I build targeted lists before sending a single InMail. For niche roles where the talent pool is thin — MTech profiles not oriented toward industry, senior engineering candidates not actively looking — I have sourced through job fairs, direct outreach, and non-traditional channels and closed profiles that job boards could not deliver.</div>
+        <div class="tag-row">
+          <span class="tag">Outbound first</span>
+          <span class="tag">Niche sourcing</span>
+          <span class="tag tool">LinkedIn Recruiter</span>
+          <span class="tag tool">Boolean / X-ray</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="s-row">
+      <div class="s-left"><div class="s-dot"></div></div>
+      <div class="s-content">
+        <div class="s-title">Pipeline hygiene so nothing goes cold</div>
+        <div class="s-body">Every candidate has a next action and a date. I run structured post-offer follow-up at 1 week, 2 weeks, and 30 days, with the hiring manager involved as the relationship owner, not just the approver. That cadence is why my offer-to-join rate has stayed above 90% across volume and senior mandates simultaneously.</div>
+        <div class="tag-row">
+          <span class="tag">90%+ O2J rate</span>
+          <span class="tag">Post-offer engagement</span>
+          <span class="tag tool">Workable / ATS</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="rule">
+
+  <!-- SECTION 2: DUAL TRACK -->
+  <div class="sec-label">Running GTM and Engineering at the same time</div>
+
+  <div class="track-wrap">
+
+    <div class="track-card">
+      <div class="track-eyebrow">GTM and Sales</div>
+      <div class="track-title">Where GTM hiring breaks — and how I handle it</div>
+      <div class="track-body">The brief drifts. The HM wants a profile the market does not have at the budget available. I push back early, bring market data on what comparable candidates actually look like, and reset expectations before sourcing starts rather than after three rounds of declined offers. Ran regional Sales hiring across multiple language markets simultaneously, 20-25 lateral mandates in parallel, while keeping pipeline visibility clean across all of them.</div>
+      <div class="tag-row">
+        <span class="tag">HM pushback</span>
+        <span class="tag">Market intel</span>
+        <span class="tag">Parallel mandates</span>
+      </div>
+    </div>
+
+    <div class="track-card">
+      <div class="track-eyebrow">Engineering and Product</div>
+      <div class="track-title">Where tech hiring breaks — and how I handle it</div>
+      <div class="track-body">Wrong profiles reach the panel, panel loses trust in the recruiter, sourcing effort gets wasted. I filter aggressively before anything moves to the hiring manager. AI-assisted resume evaluation catches fitment mismatches before the HM sees a profile. SDE1 and SDE2 hires closed within Week 1-2 of sourcing, including IIT and NIT profiles, by doing the hard filtering work before the interview stage rather than inside it.</div>
+      <div class="tag-row">
+        <span class="tag">Pre-panel filtering</span>
+        <span class="tag">IIT / NIT sourcing</span>
+        <span class="tag">Tech screening</span>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="rule">
+
+  <!-- SECTION 3: AI TOOLS -->
+  <div class="sec-label">Four AI tools I built and use daily</div>
+
+  <div class="ai-grid">
+
+    <div class="ai-card">
+      <div class="ai-card-title">Resume evaluation agent</div>
+      <div class="ai-card-body">Processes 50+ candidates per run. Generates a fit score, skill gap analysis, and tailored interview questions per candidate. Cuts screening time by 90%. The panel gets a pre-read, not a raw CV stack.</div>
+      <div class="ai-tools">
+        <span class="ai-tool">Gemini</span>
+        <span class="ai-tool">Google Apps Script</span>
+        <span class="ai-tool">Sheets</span>
+      </div>
+    </div>
+
+    <div class="ai-card">
+      <div class="ai-card-title">CRM automation agent</div>
+      <div class="ai-card-body">Scans pipeline daily. Applies DRAFT, WAIT, ESCALATE logic per stage. Auto-generates follow-up drafts per candidate. No candidate goes cold without a flag.</div>
+      <div class="ai-tools">
+        <span class="ai-tool">HubSpot API</span>
+        <span class="ai-tool">Gmail API</span>
+        <span class="ai-tool">N8N</span>
+      </div>
+    </div>
+
+    <div class="ai-card">
+      <div class="ai-card-title">Structured feedback GPT</div>
+      <div class="ai-card-body">Converts panel notes into structured candidate feedback in under 60 seconds. Consistent format across all evaluators. Faster feedback loops, fewer offer-stage dropouts from candidate uncertainty.</div>
+      <div class="ai-tools">
+        <span class="ai-tool">Custom GPT</span>
+        <span class="ai-tool">Fireflies</span>
+      </div>
+    </div>
+
+    <div class="ai-card">
+      <div class="ai-card-title">Sourcing and follow-up automation</div>
+      <div class="ai-card-body">Outreach sequencing, pipeline reporting, and candidate follow-up cadences automated. 60% reduction in manual admin. Time freed goes back into sourcing, not spreadsheets.</div>
+      <div class="ai-tools">
+        <span class="ai-tool">N8N</span>
+        <span class="ai-tool">Make.com</span>
+        <span class="ai-tool">Zapier</span>
+      </div>
+    </div>
+
+  </div>
+
+  <hr class="rule">
+
+  <!-- PROOF -->
+  <div class="sec-label">Numbers</div>
+
+  <div class="proof-grid">
+    <div class="proof-card">
+      <div class="proof-num">250+</div>
+      <div class="proof-label">Hires across tech, sales, and niche roles in two quarters</div>
+    </div>
+    <div class="proof-card">
+      <div class="proof-num">90%+</div>
+      <div class="proof-label">Offer-to-join rate held across all mandate types</div>
+    </div>
+    <div class="proof-card">
+      <div class="proof-num">100+</div>
+      <div class="proof-label">Active requisitions managed concurrently at peak</div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-name">M. Sai Simha Reddy</div>
+    <div class="footer-meta">
+      <a href="https://linkedin.com/in/m-sai-simha-reddy" target="_blank">linkedin.com/in/m-sai-simha-reddy</a>
+      &nbsp;·&nbsp; simhareddy8563@gmail.com &nbsp;·&nbsp; +91-9164475747
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
